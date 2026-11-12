@@ -42012,7 +42012,7 @@ $/model.19/m.0/cv3/conv/Conv_output_0
 onnx.inferonnxruntime.quantra
 descriptionRUltralytics YOLO26n model trained on /datasets/fasteners-manual-3188765e/data.yamlr
 authorUltralyticsr(
-date 2026-11-10T07:08:01.615142+07:00r
+date 2026-11-12T15:10:27.707006+07:00r
 version8.4.152r=
 license2AGPL-3.0 License (https://ultralytics.com/license)r$
 docshttps://docs.ultralytics.comr
@@ -42023,7 +42023,7 @@ onnx.inferonnxruntime.quantra
 batch1r
 imgsz
 [640, 640]r
-names{0: 'fastener'}r®
-args¥{'data': './dataset/fasteners-manual-2321b2d5/data.yaml', 'batch': 1, 'fraction': 1.0, 'quantize': 8, 'nms': None, 'dynamic': False, 'simplify': True, 'opset': None}r
+names{0: 'fastener'}r€
+args÷{'data': '/mnt/2ABE6E23BE6DE7B1/Users/AntleredSnek/Documents/Code Stuff/Python/yolo_benchmark/dataset/fasteners-manual-2321b2d5/data.yaml', 'batch': 1, 'fraction': 1.0, 'quantize': 8, 'nms': None, 'dynamic': False, 'simplify': True, 'opset': None}r
 channels3r
 end2endFalse

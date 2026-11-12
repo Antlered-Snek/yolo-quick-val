@@ -374,3 +374,195 @@ Benchmarks legend:  - ✅ Success  - ❎ Export passed but validation failed  - 
 +=========================================================================================+
 | 1   LiteRT   ✅         3.3         0.4944                22.32                    44.8 |
 +-----------------------------------------------------------------------------------------+
+
+Benchmarks complete for models/yolo26n-fasteners02.pt on ./dataset/fasteners-manual-2321b2d5/data.yaml at imgsz=640 (5.15s)
+Benchmarks legend:  - ✅ Success  - ❎ Export passed but validation failed  - ❌️ Export failed
++-------------------------------------------------------------------------------------------+
+|     Format    Status❔   Size (MB)   metrics/mAP50-95(B)   Inference time (ms/im)   FPS   |
++===========================================================================================+
+| 1   PyTorch   ✅         5.2         0.7761                42.0                     23.81 |
++-------------------------------------------------------------------------------------------+
+
+Benchmarks complete for models/yolo26n-fasteners02.pt on ./dataset/fasteners-manual-2321b2d5/data.yaml at imgsz=640 (4.36s)
+Benchmarks legend:  - ✅ Success  - ❎ Export passed but validation failed  - ❌️ Export failed
++------------------------------------------------------------------------------------------+
+|     Format   Status❔   Size (MB)   metrics/mAP50-95(B)   Inference time (ms/im)   FPS   |
++==========================================================================================+
+| 1   ONNX     ✅         9.4         0.7761                27.6                     36.24 |
++------------------------------------------------------------------------------------------+
+
+Benchmarks complete for models/yolo26n-fasteners02.pt on ./dataset/fasteners-manual-2321b2d5/data.yaml at imgsz=640 (3.88s)
+Benchmarks legend:  - ✅ Success  - ❎ Export passed but validation failed  - ❌️ Export failed
++------------------------------------------------------------------------------------------+
+|     Format   Status❔   Size (MB)   metrics/mAP50-95(B)   Inference time (ms/im)   FPS   |
++==========================================================================================+
+| 1   ONNX     ✅         4.8         0.7742                26.79                    37.33 |
++------------------------------------------------------------------------------------------+
+
+Benchmarks complete for models/yolo26n-fasteners02.pt on ./dataset/fasteners-manual-2321b2d5/data.yaml at imgsz=640 (13.03s)
+Benchmarks legend:  - ✅ Success  - ❎ Export passed but validation failed  - ❌️ Export failed
++------------------------------------------------------------------------------------------+
+|     Format   Status❔   Size (MB)   metrics/mAP50-95(B)   Inference time (ms/im)   FPS   |
++==========================================================================================+
+| 1   ONNX     ✅         2.8         0.6927                93.5                     10.69 |
++------------------------------------------------------------------------------------------+
+
+Benchmarks complete for models/yolo26n-fasteners02.pt on ./dataset/fasteners-manual-2321b2d5/data.yaml at imgsz=640 (8.04s)
+Benchmarks legend:  - ✅ Success  - ❎ Export passed but validation failed  - ❌️ Export failed
++------------------------------------------------------------------------------------------+
+|     Format    Status❔   Size (MB)   metrics/mAP50-95(B)   Inference time (ms/im)   FPS  |
++==========================================================================================+
+| 1   PyTorch   ✅         5.2         0.7761                117.39                   8.52 |
++------------------------------------------------------------------------------------------+
+
+Benchmarks complete for models/yolo26n-fasteners02.pt on ./dataset/fasteners-manual-2321b2d5/data.yaml at imgsz=640 (4.17s)
+Benchmarks legend:  - ✅ Success  - ❎ Export passed but validation failed  - ❌️ Export failed
++------------------------------------------------------------------------------------------+
+|     Format   Status❔   Size (MB)   metrics/mAP50-95(B)   Inference time (ms/im)   FPS   |
++==========================================================================================+
+| 1   ONNX     ✅         9.4         0.7761                27.91                    35.83 |
++------------------------------------------------------------------------------------------+
+
+Benchmarks complete for models/yolo26n-fasteners02.pt on ./dataset/fasteners-manual-2321b2d5/data.yaml at imgsz=640 (4.45s)
+Benchmarks legend:  - ✅ Success  - ❎ Export passed but validation failed  - ❌️ Export failed
++------------------------------------------------------------------------------------------+
+|     Format   Status❔   Size (MB)   metrics/mAP50-95(B)   Inference time (ms/im)   FPS   |
++==========================================================================================+
+| 1   ONNX     ✅         4.8         0.7742                32.18                    31.08 |
++------------------------------------------------------------------------------------------+
+
+Benchmarks complete for models/yolo26n-fasteners02.pt on ./dataset/fasteners-manual-2321b2d5/data.yaml at imgsz=640 (12.49s)
+Benchmarks legend:  - ✅ Success  - ❎ Export passed but validation failed  - ❌️ Export failed
++------------------------------------------------------------------------------------------+
+|     Format   Status❔   Size (MB)   metrics/mAP50-95(B)   Inference time (ms/im)   FPS   |
++==========================================================================================+
+| 1   ONNX     ✅         2.8         0.6927                84.82                    11.79 |
++------------------------------------------------------------------------------------------+
+
+Benchmarks complete for models/yolo26n-fasteners02.pt on ./dataset/fasteners-manual-2321b2d5/data.yaml at imgsz=640 (11.06s)
+Benchmarks legend:  - ✅ Success  - ❎ Export passed but validation failed  - ❌️ Export failed
++-------------------------------------------------------------------------------------------+
+|     Format    Status❔   Size (MB)   metrics/mAP50-95(B)   Inference time (ms/im)   FPS   |
++===========================================================================================+
+| 1   PyTorch   ✅         5.2         0.7761                93.07                    10.74 |
++-------------------------------------------------------------------------------------------+
+
+Benchmarks complete for models/yolo26n-fasteners02.pt on ./dataset/fasteners-manual-2321b2d5/data.yaml at imgsz=640 (3.70s)
+Benchmarks legend:  - ✅ Success  - ❎ Export passed but validation failed  - ❌️ Export failed
++-----------------------------------------------------------------------------------------+
+|     Format   Status❔   Size (MB)   metrics/mAP50-95(B)   Inference time (ms/im)   FPS  |
++=========================================================================================+
+| 1   ONNX     ✅         9.4         0.7761                22.93                    43.6 |
++-----------------------------------------------------------------------------------------+
+
+Benchmarks complete for models/yolo26n-fasteners02.pt on ./dataset/fasteners-manual-2321b2d5/data.yaml at imgsz=640 (3.61s)
+Benchmarks legend:  - ✅ Success  - ❎ Export passed but validation failed  - ❌️ Export failed
++------------------------------------------------------------------------------------------+
+|     Format   Status❔   Size (MB)   metrics/mAP50-95(B)   Inference time (ms/im)   FPS   |
++==========================================================================================+
+| 1   ONNX     ✅         4.8         0.7742                28.4                     35.21 |
++------------------------------------------------------------------------------------------+
+
+Benchmarks complete for models/yolo26n-fasteners02.pt on ./dataset/fasteners-manual-2321b2d5/data.yaml at imgsz=640 (10.74s)
+Benchmarks legend:  - ✅ Success  - ❎ Export passed but validation failed  - ❌️ Export failed
++------------------------------------------------------------------------------------------+
+|     Format   Status❔   Size (MB)   metrics/mAP50-95(B)   Inference time (ms/im)   FPS   |
++==========================================================================================+
+| 1   ONNX     ✅         2.8         0.6927                63.97                    15.63 |
++------------------------------------------------------------------------------------------+
+
+Benchmarks complete for models/yolo26n-fasteners02.pt on ./dataset/fasteners-manual-2321b2d5/data.yaml at imgsz=640 (15.78s)
+Benchmarks legend:  - ✅ Success  - ❎ Export passed but validation failed  - ❌️ Export failed
++------------------------------------------------------------------------------------------+
+|     Format   Status❔   Size (MB)   metrics/mAP50-95(B)   Inference time (ms/im)   FPS   |
++==========================================================================================+
+| 1   LiteRT   ✅         9.4         0.7761                19.79                    50.52 |
++------------------------------------------------------------------------------------------+
+
+Benchmarks complete for models/yolo26n-fasteners02.pt on ./dataset/fasteners-manual-2321b2d5/data.yaml at imgsz=640 (30.22s)
+Benchmarks legend:  - ✅ Success  - ❎ Export passed but validation failed  - ❌️ Export failed
++------------------------------------------------------------------------------------------+
+|     Format   Status❔   Size (MB)   metrics/mAP50-95(B)   Inference time (ms/im)   FPS   |
++==========================================================================================+
+| 1   LiteRT   ✅         2.8         0.5558                27.29                    36.64 |
++------------------------------------------------------------------------------------------+
+
+Benchmarks complete for models/yolov8n-fasteners02.pt on ./dataset/fasteners-manual-2321b2d5/data.yaml at imgsz=640 (2.23s)
+Benchmarks legend:  - ✅ Success  - ❎ Export passed but validation failed  - ❌️ Export failed
++-------------------------------------------------------------------------------------------+
+|     Format    Status❔   Size (MB)   metrics/mAP50-95(B)   Inference time (ms/im)   FPS   |
++===========================================================================================+
+| 1   PyTorch   ✅         6.2         0.7517                42.41                    23.58 |
++-------------------------------------------------------------------------------------------+
+
+Benchmarks complete for models/yolov8n-fasteners02.pt on ./dataset/fasteners-manual-2321b2d5/data.yaml at imgsz=640 (3.61s)
+Benchmarks legend:  - ✅ Success  - ❎ Export passed but validation failed  - ❌️ Export failed
++------------------------------------------------------------------------------------------+
+|     Format   Status❔   Size (MB)   metrics/mAP50-95(B)   Inference time (ms/im)   FPS   |
++==========================================================================================+
+| 1   ONNX     ✅         12.2        0.7517                40.11                    24.93 |
++------------------------------------------------------------------------------------------+
+
+Benchmarks complete for models/yolov8n-fasteners02.pt on ./dataset/fasteners-manual-2321b2d5/data.yaml at imgsz=640 (3.45s)
+Benchmarks legend:  - ✅ Success  - ❎ Export passed but validation failed  - ❌️ Export failed
++------------------------------------------------------------------------------------------+
+|     Format   Status❔   Size (MB)   metrics/mAP50-95(B)   Inference time (ms/im)   FPS   |
++==========================================================================================+
+| 1   ONNX     ✅         6.1         0.754                 33.83                    29.56 |
++------------------------------------------------------------------------------------------+
+
+Benchmarks complete for models/yolov8n-fasteners02.pt on ./dataset/fasteners-manual-2321b2d5/data.yaml at imgsz=640 (8.80s)
+Benchmarks legend:  - ✅ Success  - ❎ Export passed but validation failed  - ❌️ Export failed
++------------------------------------------------------------------------------------------+
+|     Format   Status❔   Size (MB)   metrics/mAP50-95(B)   Inference time (ms/im)   FPS   |
++==========================================================================================+
+| 1   ONNX     ✅         3.4         0.7459                62.58                    15.98 |
++------------------------------------------------------------------------------------------+
+
+Benchmarks complete for models/yolov8n-fasteners02.pt on ./dataset/fasteners-manual-2321b2d5/data.yaml at imgsz=640 (9.02s)
+Benchmarks legend:  - ✅ Success  - ❎ Export passed but validation failed  - ❌️ Export failed
++------------------------------------------------------------------------------------------+
+|     Format   Status❔   Size (MB)   metrics/mAP50-95(B)   Inference time (ms/im)   FPS   |
++==========================================================================================+
+| 1   LiteRT   ✅         12.2        0.7517                26.2                     38.17 |
++------------------------------------------------------------------------------------------+
+
+Benchmarks complete for models/yolov8n-fasteners02.pt on ./dataset/fasteners-manual-2321b2d5/data.yaml at imgsz=640 (23.40s)
+Benchmarks legend:  - ✅ Success  - ❎ Export passed but validation failed  - ❌️ Export failed
++------------------------------------------------------------------------------------------+
+|     Format   Status❔   Size (MB)   metrics/mAP50-95(B)   Inference time (ms/im)   FPS   |
++==========================================================================================+
+| 1   LiteRT   ✅         3.3         0.5123                21.18                    47.21 |
++------------------------------------------------------------------------------------------+
+shape: (8, 8)
+┌─────┬────────┬─────────┬──────────────┬───────────┬─────────────────────┬────────────────────────┬───────┐
+│     ┆ Model  ┆ Format  ┆ Quantization ┆ Size (MB) ┆ metrics/mAP50-95(B) ┆ Inference time (ms/im) ┆ FPS   │
+│ --- ┆ ---    ┆ ---     ┆ ---          ┆ ---       ┆ ---                 ┆ ---                    ┆ ---   │
+│ u32 ┆ str    ┆ str     ┆ str          ┆ f64       ┆ f64                 ┆ f64                    ┆ f64   │
+╞═════╪════════╪═════════╪══════════════╪═══════════╪═════════════════════╪════════════════════════╪═══════╡
+│ 1   ┆ YOLO26 ┆ PyTorch ┆ FP32         ┆ 5.2       ┆ 0.7761              ┆ 41.29                  ┆ 24.22 │
+│ 2   ┆ YOLO26 ┆ ONNX    ┆ INT8         ┆ 2.8       ┆ 0.6927              ┆ 60.41                  ┆ 16.55 │
+│ 3   ┆ YOLO26 ┆ LiteRT  ┆ FP32         ┆ 9.4       ┆ 0.7761              ┆ 19.38                  ┆ 51.59 │
+│ 4   ┆ YOLO26 ┆ LiteRT  ┆ INT8         ┆ 2.8       ┆ 0.5558              ┆ 26.74                  ┆ 37.4  │
+│ 5   ┆ YOLOv8 ┆ PyTorch ┆ FP32         ┆ 6.2       ┆ 0.7517              ┆ 42.22                  ┆ 23.69 │
+│ 6   ┆ YOLOv8 ┆ ONNX    ┆ INT8         ┆ 3.4       ┆ 0.7459              ┆ 57.14                  ┆ 17.5  │
+│ 7   ┆ YOLOv8 ┆ LiteRT  ┆ FP32         ┆ 12.2      ┆ 0.7517              ┆ 24.82                  ┆ 40.29 │
+│ 8   ┆ YOLOv8 ┆ LiteRT  ┆ INT8         ┆ 3.3       ┆ 0.5123              ┆ 21.64                  ┆ 46.21 │
+└─────┴────────┴─────────┴──────────────┴───────────┴─────────────────────┴────────────────────────┴───────┘
+shape: (10, 8)
+┌─────┬────────┬─────────┬──────────────┬───────────┬─────────────────────┬────────────────────────┬───────┐
+│     ┆ Model  ┆ Format  ┆ Quantization ┆ Size (MB) ┆ metrics/mAP50-95(B) ┆ Inference time (ms/im) ┆ FPS   │
+│ --- ┆ ---    ┆ ---     ┆ ---          ┆ ---       ┆ ---                 ┆ ---                    ┆ ---   │
+│ u32 ┆ str    ┆ str     ┆ str          ┆ f64       ┆ f64                 ┆ f64                    ┆ f64   │
+╞═════╪════════╪═════════╪══════════════╪═══════════╪═════════════════════╪════════════════════════╪═══════╡
+│ 1   ┆ YOLO26 ┆ PyTorch ┆ FP32         ┆ 5.2       ┆ 0.7761              ┆ 41.88                  ┆ 23.88 │
+│ 2   ┆ YOLO26 ┆ ONNX    ┆ FP32         ┆ 9.4       ┆ 0.7761              ┆ 28.17                  ┆ 35.5  │
+│ 3   ┆ YOLO26 ┆ ONNX    ┆ INT8         ┆ 2.8       ┆ 0.6927              ┆ 63.14                  ┆ 15.84 │
+│ 4   ┆ YOLO26 ┆ LiteRT  ┆ FP32         ┆ 9.4       ┆ 0.7761              ┆ 20.53                  ┆ 48.7  │
+│ 5   ┆ YOLO26 ┆ LiteRT  ┆ INT8         ┆ 2.8       ┆ 0.5433              ┆ 29.47                  ┆ 33.94 │
+│ 6   ┆ YOLOv8 ┆ PyTorch ┆ FP32         ┆ 6.2       ┆ 0.7517              ┆ 46.3                   ┆ 21.6  │
+│ 7   ┆ YOLOv8 ┆ ONNX    ┆ FP32         ┆ 12.2      ┆ 0.7517              ┆ 41.3                   ┆ 24.21 │
+│ 8   ┆ YOLOv8 ┆ ONNX    ┆ INT8         ┆ 3.4       ┆ 0.7459              ┆ 64.3                   ┆ 15.55 │
+│ 9   ┆ YOLOv8 ┆ LiteRT  ┆ FP32         ┆ 12.2      ┆ 0.7517              ┆ 27.34                  ┆ 36.58 │
+│ 10  ┆ YOLOv8 ┆ LiteRT  ┆ INT8         ┆ 3.3       ┆ 0.5034              ┆ 22.92                  ┆ 43.62 │
+└─────┴────────┴─────────┴──────────────┴───────────┴─────────────────────┴────────────────────────┴───────┘
