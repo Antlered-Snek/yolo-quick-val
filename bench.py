@@ -5,6 +5,8 @@ import polars as pl
 from ultralytics import YOLO
 from ultralytics.utils import LOGGER
 
+from model_artifacts import model_artifact_path
+
 dev_message: str = "Laptop benchmark"
 
 ROOT = Path(__file__).resolve().parent
@@ -12,12 +14,15 @@ models = (
 	(ROOT / "models/yolo26n-fasteners02.pt", "YOLO26"),
 	(ROOT / "models/yolov8n-fasteners02.pt", "YOLOv8"),
 )
-dataset = ROOT / "dataset/fasteners-manual-2321b2d5/data.yaml"
+# dataset = ROOT / "dataset/fasteners-manual-2321b2d5/data.yaml"
+dataset = ROOT / "dataset/fasteners-manual-61eea6d6/data.yaml"
 available_configs = {
 	"pytorch_fp32": ("PyTorch", "-", 		None, 	"FP32"),
 	"onnx_fp32": 	("ONNX", 	"onnx", 	None, 	"FP32"),
 	"onnx_fp16": 	("ONNX", 	"onnx", 	16, 	"FP16"),
 	"onnx_int8": 	("ONNX", 	"onnx", 	8, 		"INT8"),
+	"ncnn_fp32": 	("NCNN", 	"ncnn", 	None, 	"FP32"),
+	"ncnn_fp16": 	("NCNN", 	"ncnn", 	16, 	"FP16"),
 	"litert_fp32": 	("LiteRT", 	"litert", 	None, 	"FP32"),
 	"litert_int8": 	("LiteRT", 	"litert", 	8, 		"INT8"),
 }
@@ -25,28 +30,21 @@ available_configs = {
 configs_to_benchmark = (
 	"pytorch_fp32",
 	"onnx_fp32",
+	# "onnx_fp16"
 	"onnx_int8",
 	"litert_fp32",
 	"litert_int8",
+	"ncnn_fp32",
+	# "ncnn_fp16",
 )
 
 
-def artifact_path(model_path: Path, model_format: str, quantize: int | None) -> Path:
-	# Match the filenames produced by convert.py (or place equivalent files in models/).
-	if model_format == "-":
-		return model_path
-	if model_format == "onnx":
-		if quantize == 8:
-			suffix = "_int8.onnx"
-		elif quantize == 16:
-			suffix = "_fp16.onnx"
-		else:
-			suffix = ".onnx"
-	elif model_format == "litert":
-		suffix = "_int8.tflite" if quantize == 8 else ".tflite"
+def artifact_size_mb(path: Path) -> float:
+	if path.is_dir():
+		size = sum(file.stat().st_size for file in path.rglob("*") if file.is_file())
 	else:
-		raise ValueError(f"Unsupported benchmark format: {model_format}")
-	return model_path.with_name(f"{model_path.stem}{suffix}")
+		size = path.stat().st_size
+	return round(size / (1024 * 1024), 1)
 
 
 def benchmark_models() -> pl.DataFrame:
@@ -58,10 +56,13 @@ def benchmark_models() -> pl.DataFrame:
 
 	selected_configs = [available_configs[name] for name in configs_to_benchmark]
 	missing_artifacts = [
-		artifact_path(model_path, model_format, quantize)
+		model_artifact_path(model_path, model_format, quantize)
 		for model_path, _ in models
 		for _, model_format, quantize, _ in selected_configs
-		if not artifact_path(model_path, model_format, quantize).is_file()
+		if not (
+			model_artifact_path(model_path, model_format, quantize).is_file()
+			or model_artifact_path(model_path, model_format, quantize).is_dir()
+		)
 	]
 	if missing_artifacts:
 		missing_paths = "\n".join(f"  {path}" for path in missing_artifacts)
@@ -74,7 +75,7 @@ def benchmark_models() -> pl.DataFrame:
 	try:
 		for model_path, model_name in models:
 			for format_name, model_format, quantize, quantization_name in selected_configs:
-				converted_path = artifact_path(model_path, model_format, quantize)
+				converted_path = model_artifact_path(model_path, model_format, quantize)
 
 				# Load the selected artifact directly; val() evaluates it without exporting it.
 				validation = YOLO(str(converted_path)).val(
@@ -88,18 +89,25 @@ def benchmark_models() -> pl.DataFrame:
 					verbose=False,
 					conf=0.001,
 				)
+
+				# Add results for display
+				preprocess_time = validation.speed["preprocess"]
 				inference_time = validation.speed["inference"]
+				postprocess_time = validation.speed["postprocess"]
+				total_time = preprocess_time + inference_time + postprocess_time
 				results.append(
 					{
 						"Model": model_name,
 						"Format": format_name,
 						"Quantization": quantization_name,
-						"Size (MB)": round(converted_path.stat().st_size / (1024 * 1024), 1),
-						"metrics/mAP50-95(B)": round(
-							validation.results_dict["metrics/mAP50-95(B)"], 4
-						),
-						"Inference time (ms/im)": round(inference_time, 2),
-						"FPS": round(1000 / (inference_time + 1e-3), 2),
+						"Size (MB)": artifact_size_mb(converted_path),
+						"Mean Precision": round(validation.box.mp, 4),
+						"Mean Recall": round(validation.box.mr, 4),
+						"mAP50-95": round(validation.results_dict["metrics/mAP50-95(B)"], 4),
+						"Preprocess time (ms)": round(preprocess_time, 2),
+						"Inference time (ms)": round(inference_time, 2),
+						"Postprocess time (ms)": round(postprocess_time, 2),
+						"FPS": round(1000 / (total_time + 1e-3), 2),
 					}
 				)
 	finally:
@@ -117,6 +125,10 @@ def benchmark_models() -> pl.DataFrame:
 if __name__ == "__main__":
 	results = benchmark_models()
 	# Keep the printed/logged table compact and omit Polars' dtype and shape rows.
+	# Do not let Polars hide middle columns or wrap the table to the terminal width.
+	pl.Config.set_tbl_cols(-1)
+	pl.Config.set_tbl_rows(-1)
+	pl.Config.set_tbl_width_chars(-1)
 	pl.Config.set_tbl_hide_column_data_types(True)
 	pl.Config.set_tbl_hide_dataframe_shape(True)
 	pl.Config.set_tbl_formatting("ASCII_BORDERS_ONLY_CONDENSED")

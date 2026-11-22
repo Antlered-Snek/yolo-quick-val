@@ -1,0 +1,16 @@
+task: detect
+name: fasteners manual
+description: Close-up indoor scenes of small metal screws and bolts on household and
+  work surfaces, photographed from near eye level for fastener object detection.
+bytes: 100368954
+url: https://platform.ultralytics.com/antlered-snek/datasets/fasteners-manual
+version: latest
+created_at: '2026-10-01T07:46:30.787Z'
+updated_at: '2026-11-15T22:12:17.446Z'
+names:
+  0: fastener
+test: images/test
+train: images/train
+val: images/val
+hash: 61eea6d6
+complete: true
