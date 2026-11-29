@@ -8,11 +8,11 @@ from model_artifacts import model_artifact_path
 
 ROOT = Path(__file__).resolve().parent
 models = (
-	(ROOT / "models/yolo26n-fasteners02.pt", "YOLO26"),
-	(ROOT / "models/yolov8n-fasteners02.pt", "YOLOv8"),
+	(ROOT / "models/yolo26n-fasteners05.pt", "YOLO26"),
+	(ROOT / "models/yolov8n-fasteners05.pt", "YOLOv8"),
 )
 # dataset = ROOT / "dataset/fasteners-manual-2321b2d5/data.yaml"
-dataset = ROOT / "dataset/fasteners-manual-61eea6d6/data.yaml"
+dataset = ROOT / "dataset/fasteners-manual-253b06e3/data.yaml"
 export_configs = (
 	("onnx", 8, "INT8"),
 	# ("onnx", 16, "FP16"),
@@ -33,6 +33,7 @@ def convert_models() -> None:
 				"imgsz": 640,
 				"device": "cpu",
 				"quantize": quantize,
+				"split": "train",
 			}
 			if model_format != "ncnn": export_options["data"] = str(dataset)
 			exported_path = Path(model.export(**export_options))

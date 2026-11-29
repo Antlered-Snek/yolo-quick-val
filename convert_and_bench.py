@@ -8,13 +8,13 @@ from ultralytics.utils import LOGGER
 
 # Set each model's display name independently from its checkpoint path.
 models = (
-    ("models/yolo26n-fasteners02.pt", "YOLO26"),
-    ("models/yolov8n-fasteners02.pt", "YOLOv8"),
+    ("models/yolo26n-fasteners05.pt", "YOLO26"),
+    ("models/yolov8n-fasteners05.pt", "YOLOv8"),
 )
 
 # Choose your dataset
 # dataset = "./dataset/fasteners-manual.ndjson"
-dataset = "./dataset/fasteners-manual-2321b2d5/data.yaml"
+dataset = "./dataset/fasteners-manual-253b06e3/data.yaml"
 
 # Benchmark each supported format and quantization combination.
 benchmark_configs = (
