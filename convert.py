@@ -8,8 +8,8 @@ from model_artifacts import model_artifact_path
 
 ROOT = Path(__file__).resolve().parent
 models = (
-	(ROOT / "models/yolo26n-fasteners05.pt", "YOLO26"),
-	(ROOT / "models/yolov8n-fasteners05.pt", "YOLOv8"),
+	(ROOT / "models/yolov8n-fasteners05.pt", "YOLOv8n"),
+	(ROOT / "models/yolo26n-fasteners05.pt", "YOLO26n"),
 )
 # dataset = ROOT / "dataset/fasteners-manual-2321b2d5/data.yaml"
 dataset = ROOT / "dataset/fasteners-manual-253b06e3/data.yaml"
